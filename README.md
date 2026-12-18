@@ -26,7 +26,7 @@
 ## Application Architecture
 
 ```text
-expense-tracker-mern/
+spendwise-expense-tracker/
 ├── client/                     # React.js frontend (Vite)
 │   └── src/
 │       ├── api/expensesApi.js  # Fetch wrapper for /api/expenses
@@ -52,8 +52,8 @@ expense-tracker-mern/
 ## Setup & Installation
 
 ```bash
-git clone <your-public-github-repo-url>
-cd expense-tracker-mern
+git clone https://github.com/SAYALITADAGE/spendwise-expense-tracker.git
+cd spendwise-expense-tracker
 npm run install:all
 ```
 
@@ -65,7 +65,7 @@ Copy `server/.env.example` to `server/.env`:
 
 ## Running the Application
 
-Open two terminals in `expense-tracker-mern`:
+Open two terminals in `spendwise-expense-tracker`:
 
 **Terminal 1 — Backend API (`http://localhost:5000`):**
 ```bash
