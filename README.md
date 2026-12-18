@@ -114,7 +114,7 @@ All **5 integration tests** in `server/tests/expense.test.js` verify:
 ## Screenshots
 
 **Summary & Category Breakdown:**
-![SpendWise Summary](docs/spendwise-summary.png)
+![SpendWise Summary](docs/spendwise-summary-no-taskbar.png)
 
 **Add Expense & Filtered Expenses Table:**
 ![SpendWise Dashboard](docs/spendwise-dashboard-no-taskbar.png)
